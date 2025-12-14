@@ -1,0 +1,9 @@
+{
+  "name": "AuraX Multi AI",
+  "description": "A comprehensive multi-modal AI studio featuring Chat, Image Generation, Video Creation, Live Audio, and Grounding capabilities powered by Gemini 2.5 and 3.0 models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
